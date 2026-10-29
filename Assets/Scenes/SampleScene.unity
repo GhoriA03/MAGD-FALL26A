@@ -2172,7 +2172,7 @@ GameObject:
   - component: {fileID: 1373401522}
   - component: {fileID: 1373401521}
   - component: {fileID: 1373401520}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: PlatformChaser
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2413,7 +2413,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: eb6562c22a6546b4694fcc4bd2a0c6d7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  jumpHeight: 4
+  jumpHeight: 2.5
   upGravityScale: 2
   downGravityScale: 3
   jumpSound: {fileID: 0}
