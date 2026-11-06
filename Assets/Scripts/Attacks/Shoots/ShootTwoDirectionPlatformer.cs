@@ -1,6 +1,7 @@
 ﻿using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.UIElements;
 
 public class ShootTwoDirectionPlatformer : ShootFourDirection
 {
@@ -99,8 +100,23 @@ public class ShootTwoDirectionPlatformer : ShootFourDirection
         if (!newProject) newProject = Instantiate(projectile, position, transform.rotation);
 
         if (newProject.GetComponent<ProjectileMove>())
-            newProject.GetComponent<ProjectileMove>().setValues(this, projectileSpeed, liveTime,
-                getVector2FromDirection(direction), isEnemy, destroyOtherProjectiles, transform.root);
+        {
+            Vector2 shootDirection = getVector2FromDirection(direction);
+
+            if (isEnemy && FollowsPlayer)
+            {
+                GameObject player = GameObject.FindGameObjectWithTag("Player");
+
+                if (player != null)
+                {
+                    shootDirection = (player.transform.position - (Vector3)position).normalized;
+                }
+            }
+
+            newProject.GetComponent<ProjectileMove>().setValues(
+                this, projectileSpeed, liveTime,
+                shootDirection, isEnemy, destroyOtherProjectiles, transform.root);
+        }
         else
             Debug.LogWarning(
                 "ProjectileMove component not found on " + newProject.name + ". This object will not move!");

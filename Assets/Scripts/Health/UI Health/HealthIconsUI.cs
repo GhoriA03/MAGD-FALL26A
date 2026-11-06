@@ -17,7 +17,7 @@ public class HealthIconsUI : HealthUI   // base in HealthBarUI.cs
 
     public override void setHealth(int max)
     {
-        base.setHealth(max);
+        base.setHealth(Mathf.CeilToInt(max / 4f));
 
         if (!healthIcon)
         {
@@ -55,6 +55,7 @@ public class HealthIconsUI : HealthUI   // base in HealthBarUI.cs
 
     public override void updateHealth(int newHealth)
     {
+        newHealth = Mathf.CeilToInt(newHealth / 4f);
         if (newHealth < 0) newHealth = 0;
         else if (newHealth > maxHealth) newHealth = maxHealth;
         else if (newHealth == currentHealth) return;
