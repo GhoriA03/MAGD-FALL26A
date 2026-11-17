@@ -1,6 +1,5 @@
 ﻿using System.Collections;
 using System.Collections.Generic;
-using UnityEditor;
 using UnityEngine;
 
 public class PokeFourDirection : PokeAllDirection
@@ -50,8 +49,6 @@ public class PokeFourDirection : PokeAllDirection
         }
 
         Debug.DrawRay(attackOffset.position, direction * attackRange, Color.red, attackTime);
-        Handles.color = Color.red;
-        Handles.DrawWireDisc(attackOffset.position, Vector3.forward, attackRange);
 
         yield return new WaitForSeconds(attackTime / 2);
         // if ray cast hits, do damage
