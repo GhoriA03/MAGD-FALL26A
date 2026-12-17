@@ -1,0 +1,1248 @@
+fileFormatVersion: 2
+guid: b224f15a8cd6b3a43b551fe7886f1b90
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -789869861793669163
+    second: Glowing Pixel Lantern Sprite_0
+  - first:
+      213: 3686511245418714405
+    second: Glowing Pixel Lantern Sprite_1
+  - first:
+      213: -4377184494966752606
+    second: Glowing Pixel Lantern Sprite_2
+  - first:
+      213: -1175436732873845442
+    second: Glowing Pixel Lantern Sprite_3
+  - first:
+      213: -5648947045206027686
+    second: Glowing Pixel Lantern Sprite_4
+  - first:
+      213: -5587608209386679145
+    second: Glowing Pixel Lantern Sprite_5
+  - first:
+      213: -4150780157272522451
+    second: Glowing Pixel Lantern Sprite_6
+  - first:
+      213: 6873972693426618784
+    second: Glowing Pixel Lantern Sprite_7
+  - first:
+      213: 7174086321714479716
+    second: Glowing Pixel Lantern Sprite_8
+  - first:
+      213: -8413429964494658325
+    second: Glowing Pixel Lantern Sprite_9
+  - first:
+      213: -213835164821764637
+    second: Glowing Pixel Lantern Sprite_10
+  - first:
+      213: -5690831311524242447
+    second: Glowing Pixel Lantern Sprite_11
+  - first:
+      213: -3241808852521711889
+    second: Glowing Pixel Lantern Sprite_12
+  - first:
+      213: -174712520703214769
+    second: Glowing Pixel Lantern Sprite_13
+  - first:
+      213: -5072574235341692840
+    second: Glowing Pixel Lantern Sprite_14
+  - first:
+      213: -8565515957772154384
+    second: Glowing Pixel Lantern Sprite_15
+  - first:
+      213: 1419223415307155545
+    second: Glowing Pixel Lantern Sprite_16
+  - first:
+      213: -2867238661881767320
+    second: Glowing Pixel Lantern Sprite_17
+  - first:
+      213: 8735363766005578639
+    second: Glowing Pixel Lantern Sprite_18
+  - first:
+      213: -2347133227093140732
+    second: Glowing Pixel Lantern Sprite_19
+  - first:
+      213: 280830836496859189
+    second: Glowing Pixel Lantern Sprite_20
+  - first:
+      213: 3694094795231230716
+    second: Glowing Pixel Lantern Sprite_21
+  - first:
+      213: 888920754578831754
+    second: Glowing Pixel Lantern Sprite_22
+  - first:
+      213: 791897760269564805
+    second: Glowing Pixel Lantern Sprite_23
+  - first:
+      213: -7434467050675205013
+    second: Glowing Pixel Lantern Sprite_24
+  - first:
+      213: 4955235363645643797
+    second: Glowing Pixel Lantern Sprite_25
+  - first:
+      213: -4860564630690249324
+    second: Glowing Pixel Lantern Sprite_26
+  - first:
+      213: 2585786458155383542
+    second: Glowing Pixel Lantern Sprite_27
+  - first:
+      213: -3653165129008165191
+    second: Glowing Pixel Lantern Sprite_28
+  - first:
+      213: 7064680031081980864
+    second: Glowing Pixel Lantern Sprite_29
+  - first:
+      213: -1185096332760135640
+    second: Glowing Pixel Lantern Sprite_30
+  - first:
+      213: -4793833685913795863
+    second: Glowing Pixel Lantern Sprite_31
+  - first:
+      213: -6472172350213887071
+    second: Glowing Pixel Lantern Sprite_32
+  - first:
+      213: 697376442745825639
+    second: Glowing Pixel Lantern Sprite_33
+  - first:
+      213: 6713812439534841326
+    second: Glowing Pixel Lantern Sprite_34
+  - first:
+      213: 1582783284490219739
+    second: Glowing Pixel Lantern Sprite_35
+  - first:
+      213: -2569101856685634064
+    second: Glowing Pixel Lantern Sprite_36
+  - first:
+      213: 9184478308224479144
+    second: Glowing Pixel Lantern Sprite_37
+  - first:
+      213: 7330114276955060248
+    second: Glowing Pixel Lantern Sprite_38
+  - first:
+      213: 2567449615686335473
+    second: Glowing Pixel Lantern Sprite_39
+  - first:
+      213: -3501337965419826876
+    second: Glowing Pixel Lantern Sprite_40
+  - first:
+      213: -9171805026206319136
+    second: Glowing Pixel Lantern Sprite_41
+  - first:
+      213: 6319349729114111549
+    second: Glowing Pixel Lantern Sprite_42
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Glowing Pixel Lantern Sprite_0
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 673
+        width: 335
+        height: 291
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5df500dab81d905f0800000000000000
+      internalID: -789869861793669163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Pixel Lantern Sprite_1
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 0
+        width: 849
+        height: 934
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5255aab127e192330800000000000000
+      internalID: 3686511245418714405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Pixel Lantern Sprite_2
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 831
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aab825a4ed1143c0800000000000000
+      internalID: -4377184494966752606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Pixel Lantern Sprite_3
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 798
+        width: 63
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e35db19e48200bfe0800000000000000
+      internalID: -1175436732873845442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Pixel Lantern Sprite_4
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 151
+        width: 401
+        height: 771
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a52908f7798ea91b0800000000000000
+      internalID: -5648947045206027686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Pixel Lantern Sprite_5
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 661
+        width: 127
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 794537f10f3d472b0800000000000000
+      internalID: -5587608209386679145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Pixel Lantern Sprite_6
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 788
+        width: 14
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d21080150777566c0800000000000000
+      internalID: -4150780157272522451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Pixel Lantern Sprite_7
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 581
+        width: 21
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a1cd6baeb1456f50800000000000000
+      internalID: 6873972693426618784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Pixel Lantern Sprite_8
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 601
+        width: 71
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 462c7c9ef797f8360800000000000000
+      internalID: 7174086321714479716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Pixel Lantern Sprite_9
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 590
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be42ba7060e7d3b80800000000000000
+      internalID: -8413429964494658325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Pixel Lantern Sprite_10
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 81
+        width: 423
+        height: 497
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e5cf40fc0e480df0800000000000000
+      internalID: -213835164821764637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Pixel Lantern Sprite_11
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 565
+        width: 35
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fb5defc21b1601b0800000000000000
+      internalID: -5690831311524242447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Pixel Lantern Sprite_12
+      rect:
+        serializedVersion: 2
+        x: 1122
+        y: 561
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe60ab34608c203d0800000000000000
+      internalID: -3241808852521711889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Pixel Lantern Sprite_13
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 383
+        width: 99
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4bfba953eb439df0800000000000000
+      internalID: -174712520703214769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Pixel Lantern Sprite_14
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 527
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 850e8adcb989a99b0800000000000000
+      internalID: -5072574235341692840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Pixel Lantern Sprite_15
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 527
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f90d035e9c212980800000000000000
+      internalID: -8565515957772154384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Pixel Lantern Sprite_16
+      rect:
+        serializedVersion: 2
+        x: 1090
+        y: 530
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 958bc464d2812b310800000000000000
+      internalID: 1419223415307155545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Pixel Lantern Sprite_17
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 505
+        width: 7
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86a5548d0a58538d0800000000000000
+      internalID: -2867238661881767320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Pixel Lantern Sprite_18
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 509
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8bb490301f3a3970800000000000000
+      internalID: 8735363766005578639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Pixel Lantern Sprite_19
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 385
+        width: 13
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40bd89ef3ce4d6fd0800000000000000
+      internalID: -2347133227093140732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Pixel Lantern Sprite_20
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 371
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5300f5b6826b5e300800000000000000
+      internalID: 280830836496859189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Pixel Lantern Sprite_21
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 397
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfa7064e4af044330800000000000000
+      internalID: 3694094795231230716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Pixel Lantern Sprite_22
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 367
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a89b42277b4165c00800000000000000
+      internalID: 888920754578831754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Pixel Lantern Sprite_23
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 319
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58b7b4b31d26dfa00800000000000000
+      internalID: 791897760269564805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Pixel Lantern Sprite_24
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 309
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6c882e5b9773d890800000000000000
+      internalID: -7434467050675205013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Pixel Lantern Sprite_25
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 290
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51c5d8c2f4884c440800000000000000
+      internalID: 4955235363645643797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Pixel Lantern Sprite_26
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 273
+        width: 35
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49541e3883ecb8cb0800000000000000
+      internalID: -4860564630690249324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Pixel Lantern Sprite_27
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 292
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fafd57651f82e320800000000000000
+      internalID: 2585786458155383542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Pixel Lantern Sprite_28
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 253
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9becf93aba95d4dc0800000000000000
+      internalID: -3653165129008165191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Pixel Lantern Sprite_29
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 251
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c3ef68de09ca0260800000000000000
+      internalID: 7064680031081980864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Pixel Lantern Sprite_30
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 239
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 828c63d0a21bd8fe0800000000000000
+      internalID: -1185096332760135640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Pixel Lantern Sprite_31
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 206
+        width: 41
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e28ec659a1e87db0800000000000000
+      internalID: -4793833685913795863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Pixel Lantern Sprite_32
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 223
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ab656cd9893e26a0800000000000000
+      internalID: -6472172350213887071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Pixel Lantern Sprite_33
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 173
+        width: 33
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76927980e249da900800000000000000
+      internalID: 697376442745825639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Pixel Lantern Sprite_34
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 177
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeda21ba7d04c2d50800000000000000
+      internalID: 6713812439534841326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Pixel Lantern Sprite_35
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 183
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd03774e20d27f510800000000000000
+      internalID: 1582783284490219739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Pixel Lantern Sprite_36
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 78
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fdc4781977b85cd0800000000000000
+      internalID: -2569101856685634064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Pixel Lantern Sprite_37
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 61
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8af20012c52d57f70800000000000000
+      internalID: 9184478308224479144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Pixel Lantern Sprite_38
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 65
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 818fce8291cc9b560800000000000000
+      internalID: 7330114276955060248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Pixel Lantern Sprite_39
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 47
+        width: 9
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fb72b192d961a320800000000000000
+      internalID: 2567449615686335473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Pixel Lantern Sprite_40
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 45
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 441ff8cdbafb86fc0800000000000000
+      internalID: -3501337965419826876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Pixel Lantern Sprite_41
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 15
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ed74d74ce337b080800000000000000
+      internalID: -9171805026206319136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Pixel Lantern Sprite_42
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 15
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3ebe47e817d2b750800000000000000
+      internalID: 6319349729114111549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Glowing Pixel Lantern Sprite_0: -789869861793669163
+      Glowing Pixel Lantern Sprite_1: 3686511245418714405
+      Glowing Pixel Lantern Sprite_10: -213835164821764637
+      Glowing Pixel Lantern Sprite_11: -5690831311524242447
+      Glowing Pixel Lantern Sprite_12: -3241808852521711889
+      Glowing Pixel Lantern Sprite_13: -174712520703214769
+      Glowing Pixel Lantern Sprite_14: -5072574235341692840
+      Glowing Pixel Lantern Sprite_15: -8565515957772154384
+      Glowing Pixel Lantern Sprite_16: 1419223415307155545
+      Glowing Pixel Lantern Sprite_17: -2867238661881767320
+      Glowing Pixel Lantern Sprite_18: 8735363766005578639
+      Glowing Pixel Lantern Sprite_19: -2347133227093140732
+      Glowing Pixel Lantern Sprite_2: -4377184494966752606
+      Glowing Pixel Lantern Sprite_20: 280830836496859189
+      Glowing Pixel Lantern Sprite_21: 3694094795231230716
+      Glowing Pixel Lantern Sprite_22: 888920754578831754
+      Glowing Pixel Lantern Sprite_23: 791897760269564805
+      Glowing Pixel Lantern Sprite_24: -7434467050675205013
+      Glowing Pixel Lantern Sprite_25: 4955235363645643797
+      Glowing Pixel Lantern Sprite_26: -4860564630690249324
+      Glowing Pixel Lantern Sprite_27: 2585786458155383542
+      Glowing Pixel Lantern Sprite_28: -3653165129008165191
+      Glowing Pixel Lantern Sprite_29: 7064680031081980864
+      Glowing Pixel Lantern Sprite_3: -1175436732873845442
+      Glowing Pixel Lantern Sprite_30: -1185096332760135640
+      Glowing Pixel Lantern Sprite_31: -4793833685913795863
+      Glowing Pixel Lantern Sprite_32: -6472172350213887071
+      Glowing Pixel Lantern Sprite_33: 697376442745825639
+      Glowing Pixel Lantern Sprite_34: 6713812439534841326
+      Glowing Pixel Lantern Sprite_35: 1582783284490219739
+      Glowing Pixel Lantern Sprite_36: -2569101856685634064
+      Glowing Pixel Lantern Sprite_37: 9184478308224479144
+      Glowing Pixel Lantern Sprite_38: 7330114276955060248
+      Glowing Pixel Lantern Sprite_39: 2567449615686335473
+      Glowing Pixel Lantern Sprite_4: -5648947045206027686
+      Glowing Pixel Lantern Sprite_40: -3501337965419826876
+      Glowing Pixel Lantern Sprite_41: -9171805026206319136
+      Glowing Pixel Lantern Sprite_42: 6319349729114111549
+      Glowing Pixel Lantern Sprite_5: -5587608209386679145
+      Glowing Pixel Lantern Sprite_6: -4150780157272522451
+      Glowing Pixel Lantern Sprite_7: 6873972693426618784
+      Glowing Pixel Lantern Sprite_8: 7174086321714479716
+      Glowing Pixel Lantern Sprite_9: -8413429964494658325
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -957,10 +957,10 @@ MonoBehaviour:
 
     SPACE - JUMP
 
-    Q - ACTIVATE LEVER
+    E - INTERACT WITH BUTTONS
 
-    E - INTERACT
-    WITH BUTTONS
+    Q -AIM
+    AT THE BAT AND PRESS Q TO SHOOT
 
 '
   m_isRightToLeft: 0

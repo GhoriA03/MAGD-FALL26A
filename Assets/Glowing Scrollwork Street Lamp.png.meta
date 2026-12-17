@@ -1,0 +1,1040 @@
+fileFormatVersion: 2
+guid: 4af2941fc7c068f47a5c570dc6981ef1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3640642370285998539
+    second: Glowing Scrollwork Street Lamp_0
+  - first:
+      213: -7725087156562968116
+    second: Glowing Scrollwork Street Lamp_1
+  - first:
+      213: 4857487420088314831
+    second: Glowing Scrollwork Street Lamp_2
+  - first:
+      213: -3730147168901882623
+    second: Glowing Scrollwork Street Lamp_3
+  - first:
+      213: 5145371094406769688
+    second: Glowing Scrollwork Street Lamp_4
+  - first:
+      213: 8611661813644705304
+    second: Glowing Scrollwork Street Lamp_5
+  - first:
+      213: -7400857133880640250
+    second: Glowing Scrollwork Street Lamp_6
+  - first:
+      213: 4474047726678897291
+    second: Glowing Scrollwork Street Lamp_7
+  - first:
+      213: 6596105494880743397
+    second: Glowing Scrollwork Street Lamp_8
+  - first:
+      213: -6788382420178678186
+    second: Glowing Scrollwork Street Lamp_9
+  - first:
+      213: -1992909304095602311
+    second: Glowing Scrollwork Street Lamp_10
+  - first:
+      213: 7072757708639554450
+    second: Glowing Scrollwork Street Lamp_11
+  - first:
+      213: 629082621575340059
+    second: Glowing Scrollwork Street Lamp_12
+  - first:
+      213: 4237249478913012377
+    second: Glowing Scrollwork Street Lamp_13
+  - first:
+      213: -2255554388803006931
+    second: Glowing Scrollwork Street Lamp_14
+  - first:
+      213: -9031876233952889079
+    second: Glowing Scrollwork Street Lamp_15
+  - first:
+      213: 2332989403046516156
+    second: Glowing Scrollwork Street Lamp_16
+  - first:
+      213: 2167922663046536169
+    second: Glowing Scrollwork Street Lamp_17
+  - first:
+      213: 1594448751170397235
+    second: Glowing Scrollwork Street Lamp_18
+  - first:
+      213: -6797334041416893361
+    second: Glowing Scrollwork Street Lamp_19
+  - first:
+      213: 2710439880342759188
+    second: Glowing Scrollwork Street Lamp_20
+  - first:
+      213: 1834886344209233809
+    second: Glowing Scrollwork Street Lamp_21
+  - first:
+      213: -2423804381031190540
+    second: Glowing Scrollwork Street Lamp_22
+  - first:
+      213: -4573964098038225599
+    second: Glowing Scrollwork Street Lamp_23
+  - first:
+      213: 6558951051053143474
+    second: Glowing Scrollwork Street Lamp_24
+  - first:
+      213: 480745566162176228
+    second: Glowing Scrollwork Street Lamp_25
+  - first:
+      213: -6573719359931107263
+    second: Glowing Scrollwork Street Lamp_26
+  - first:
+      213: 2147506390563431709
+    second: Glowing Scrollwork Street Lamp_27
+  - first:
+      213: -1646447430921980085
+    second: Glowing Scrollwork Street Lamp_28
+  - first:
+      213: -2698369451100602308
+    second: Glowing Scrollwork Street Lamp_29
+  - first:
+      213: -2814518198358832579
+    second: Glowing Scrollwork Street Lamp_30
+  - first:
+      213: -3374568294590101590
+    second: Glowing Scrollwork Street Lamp_31
+  - first:
+      213: 2323923710090324297
+    second: Glowing Scrollwork Street Lamp_32
+  - first:
+      213: -2361914035553184641
+    second: Glowing Scrollwork Street Lamp_33
+  - first:
+      213: 2124438230752239385
+    second: Glowing Scrollwork Street Lamp_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Glowing Scrollwork Street Lamp_0
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 1001
+        width: 211
+        height: 388
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53eeddc9d07d97dc0800000000000000
+      internalID: -3640642370285998539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Scrollwork Street Lamp_1
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 0
+        width: 923
+        height: 1518
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc1c12e092afac490800000000000000
+      internalID: -7725087156562968116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Scrollwork Street Lamp_2
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 1039
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcbea4f8213496340800000000000000
+      internalID: 4857487420088314831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Scrollwork Street Lamp_3
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 1231
+        width: 11
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10d9cadb9eadb3cc0800000000000000
+      internalID: -3730147168901882623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Scrollwork Street Lamp_4
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 1185
+        width: 25
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81cadafbfb7086740800000000000000
+      internalID: 5145371094406769688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Scrollwork Street Lamp_5
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 1023
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81eb6100bc4c28770800000000000000
+      internalID: 8611661813644705304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Scrollwork Street Lamp_6
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 1287
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60df0ade5afda4990800000000000000
+      internalID: -7400857133880640250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Scrollwork Street Lamp_7
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 1037
+        width: 35
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b82f6d0f3b2071e30800000000000000
+      internalID: 4474047726678897291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Scrollwork Street Lamp_8
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 1167
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ef6e5bfff21a8b50800000000000000
+      internalID: 6596105494880743397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Scrollwork Street Lamp_9
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1191
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65e4ebdb722dac1a0800000000000000
+      internalID: -6788382420178678186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Scrollwork Street Lamp_10
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 1175
+        width: 23
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9798fcbfb83c754e0800000000000000
+      internalID: -1992909304095602311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Scrollwork Street Lamp_11
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 1007
+        width: 185
+        height: 424
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29bcdd5b9ab772260800000000000000
+      internalID: 7072757708639554450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Scrollwork Street Lamp_12
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 1321
+        width: 13
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b10ae51bf43fab800800000000000000
+      internalID: 629082621575340059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Scrollwork Street Lamp_13
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 759
+        width: 91
+        height: 235
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 992b15f73fbbdca30800000000000000
+      internalID: 4237249478913012377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Scrollwork Street Lamp_14
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 975
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2ec2dbdb39a2b0e0800000000000000
+      internalID: -2255554388803006931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Scrollwork Street Lamp_15
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 876
+        width: 25
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 907f1fb0b6458a280800000000000000
+      internalID: -9031876233952889079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Scrollwork Street Lamp_16
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 797
+        width: 27
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb596595081706020800000000000000
+      internalID: 2332989403046516156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Scrollwork Street Lamp_17
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 775
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eb58670d22061e10800000000000000
+      internalID: 2167922663046536169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Scrollwork Street Lamp_18
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 597
+        width: 43
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 334a31201be902610800000000000000
+      internalID: 1594448751170397235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Scrollwork Street Lamp_19
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 511
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4cfca104b40ba1a0800000000000000
+      internalID: -6797334041416893361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Scrollwork Street Lamp_20
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 529
+        width: 33
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 417e1ece5ba6d9520800000000000000
+      internalID: 2710439880342759188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Scrollwork Street Lamp_21
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 479
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1977ecd8863d67910800000000000000
+      internalID: 1834886344209233809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Scrollwork Street Lamp_22
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 433
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ffa99fd1caec5ed0800000000000000
+      internalID: -2423804381031190540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Scrollwork Street Lamp_23
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 387
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 145aa0103e30680c0800000000000000
+      internalID: -4573964098038225599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Scrollwork Street Lamp_24
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 352
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b59239ea33160b50800000000000000
+      internalID: 6558951051053143474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Scrollwork Street Lamp_25
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 351
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e8c07a9b83fba600800000000000000
+      internalID: 480745566162176228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Scrollwork Street Lamp_26
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 315
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 148b23a321575c4a0800000000000000
+      internalID: -6573719359931107263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Scrollwork Street Lamp_27
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 305
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d152a6a2fa97dcd10800000000000000
+      internalID: 2147506390563431709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Scrollwork Street Lamp_28
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 307
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b477a8ae8c4a629e0800000000000000
+      internalID: -1646447430921980085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Scrollwork Street Lamp_29
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 285
+        width: 31
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c300262e7477d8ad0800000000000000
+      internalID: -2698369451100602308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Scrollwork Street Lamp_30
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 291
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3a03fc4c92d0f8d0800000000000000
+      internalID: -2814518198358832579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Scrollwork Street Lamp_31
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 271
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa749aae3002b21d0800000000000000
+      internalID: -3374568294590101590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Scrollwork Street Lamp_32
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 252
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 949aa093d4c304020800000000000000
+      internalID: 2323923710090324297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Scrollwork Street Lamp_33
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 150
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f74d7d8d2bbc83fd0800000000000000
+      internalID: -2361914035553184641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Scrollwork Street Lamp_34
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 161
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91f1f3ba0558b7d10800000000000000
+      internalID: 2124438230752239385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Glowing Scrollwork Street Lamp_0: -3640642370285998539
+      Glowing Scrollwork Street Lamp_1: -7725087156562968116
+      Glowing Scrollwork Street Lamp_10: -1992909304095602311
+      Glowing Scrollwork Street Lamp_11: 7072757708639554450
+      Glowing Scrollwork Street Lamp_12: 629082621575340059
+      Glowing Scrollwork Street Lamp_13: 4237249478913012377
+      Glowing Scrollwork Street Lamp_14: -2255554388803006931
+      Glowing Scrollwork Street Lamp_15: -9031876233952889079
+      Glowing Scrollwork Street Lamp_16: 2332989403046516156
+      Glowing Scrollwork Street Lamp_17: 2167922663046536169
+      Glowing Scrollwork Street Lamp_18: 1594448751170397235
+      Glowing Scrollwork Street Lamp_19: -6797334041416893361
+      Glowing Scrollwork Street Lamp_2: 4857487420088314831
+      Glowing Scrollwork Street Lamp_20: 2710439880342759188
+      Glowing Scrollwork Street Lamp_21: 1834886344209233809
+      Glowing Scrollwork Street Lamp_22: -2423804381031190540
+      Glowing Scrollwork Street Lamp_23: -4573964098038225599
+      Glowing Scrollwork Street Lamp_24: 6558951051053143474
+      Glowing Scrollwork Street Lamp_25: 480745566162176228
+      Glowing Scrollwork Street Lamp_26: -6573719359931107263
+      Glowing Scrollwork Street Lamp_27: 2147506390563431709
+      Glowing Scrollwork Street Lamp_28: -1646447430921980085
+      Glowing Scrollwork Street Lamp_29: -2698369451100602308
+      Glowing Scrollwork Street Lamp_3: -3730147168901882623
+      Glowing Scrollwork Street Lamp_30: -2814518198358832579
+      Glowing Scrollwork Street Lamp_31: -3374568294590101590
+      Glowing Scrollwork Street Lamp_32: 2323923710090324297
+      Glowing Scrollwork Street Lamp_33: -2361914035553184641
+      Glowing Scrollwork Street Lamp_34: 2124438230752239385
+      Glowing Scrollwork Street Lamp_4: 5145371094406769688
+      Glowing Scrollwork Street Lamp_5: 8611661813644705304
+      Glowing Scrollwork Street Lamp_6: -7400857133880640250
+      Glowing Scrollwork Street Lamp_7: 4474047726678897291
+      Glowing Scrollwork Street Lamp_8: 6596105494880743397
+      Glowing Scrollwork Street Lamp_9: -6788382420178678186
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
